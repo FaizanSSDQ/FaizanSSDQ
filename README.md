@@ -55,13 +55,14 @@ I completed my BS in Electronics with the **1st position** in my batch.
 
 ### 💼 Experience
 
-- **Visiting Faculty, Embedded Systems**, Quaid-i-Azam University · Sep 2024 – present
+- **Embedded Systems & Firmware Engineer**, Private Firm, Working on End to End Product Firmware Development
+- **Visiting Faculty, Embedded Systems**, Quaid-i-Azam University Islamabad,Taught the subjects of Embedded Systems, Real Time Systems, AI/ML
 - **Embedded Systems Engineer**, CNGL Engineering · Sep 2025 – Oct 2025
 - **Research Assistant, Autonomous Vehicles**, COMSIP Lab, Quaid-i-Azam University · Oct 2023 – Sep 2024
 
 ### 🎓 Education & awards
 
-- **MS Electronics**, Quaid-i-Azam University (2024 – 2026), CGPA 3.6: reinforcement learning for adaptive drone systems
-- **BS Electronics**, Quaid-i-Azam University (2020 – 2024), CGPA 3.8: **1st position**, QAU Merit Scholarship throughout
+- **MS Electronics**, Quaid-i-Azam University Islamabad, CGPA 3.6: reinforcement learning for adaptive drone systems
+- **BS Electronics**, Quaid-i-Azam University Islamabad, CGPA 3.8: **1st position**, QAU Merit Scholarship throughout
 - PEEF Scholarship · Prime Minister's Youth Scholarship
 - Certifications: IBM AI Engineering · Self-Driving Cars · Autonomous Vehicle Engineering · Machine Learning · Introduction to Data Engineering (DeepLearning.AI & AWS)
