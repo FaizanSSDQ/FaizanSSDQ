@@ -35,6 +35,18 @@ I completed my BS in Electronics with the **1st position** in my batch.
 - **Signal processing:** sampling, filtering, modulation and detection on microcontrollers
 - **Bring-up & production:** hardware debugging, flashing and test of embedded devices
 
+### 🩺 Health band & BLE wearables
+
+Firmware designed for a health band on the **nRF52840** with **Zephyr RTOS**. The project structure is public in
+[**Health-BLE-Wearable-Devices**](https://github.com/FaizanSSDQ/Health-BLE-Wearable-Devices); the source code is available on request.
+
+| Project | What it shows |
+|---|---|
+| [**MotionCore**: wrist-motion intelligence for health bands](https://github.com/FaizanSSDQ/Health-BLE-Wearable-Devices/tree/main/motioncore-imu-healthband) | Bosch BMI270 IMU streamed at up to 1600 Hz through the sensor FIFO with exact sensor timestamps and live loss counters; desktop monitor with live 3D orientation, Mahony fusion, shock and free-fall detection and calibration |
+| [**SkinSense**: optical wear detection for health bands](https://github.com/FaizanSSDQ/Health-BLE-Wearable-Devices/tree/main/skinsense-optical-wear-detection) | Infrared proximity sensing (ROHM RPR-0720) for on-wrist detection and skin contact; custom BLE GATT service for streaming and commands, hot-plug I²C recovery, distance calibration and a characterisation studio |
+
+<img src="https://faizanssdq.github.io/assets/projects/motioncore.webp" alt="MotionCore monitor: live 3D orientation" width="49%"> <img src="https://faizanssdq.github.io/assets/projects/skinsense.webp" alt="SkinSense: optical wear detection" width="49%">
+
 ### ⭐ Featured projects
 
 | Project | What it shows |
