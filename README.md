@@ -47,6 +47,30 @@ Firmware designed for a health band on the **nRF52840** with **Zephyr RTOS**. Th
 
 <img src="https://faizanssdq.github.io/assets/projects/motioncore.webp" alt="MotionCore monitor: live 3D orientation" width="49%"> <img src="https://faizanssdq.github.io/assets/projects/skinsense.webp" alt="SkinSense: optical wear detection" width="49%">
 
+### 🚗 Autonomous driving (Python)
+
+| Project | What it shows |
+|---|---|
+| [**Bicycle kinematic model for path prediction**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/python/bicycle-kinematic-model) | The kinematic bicycle model at the rear axle, centre of gravity and front axle with slip angle; circle, figure eight, spiral and lane change from steering inputs; validity measured against a dynamic tyre model; 3 s path prediction twice as accurate as CTRV, with a Monte-Carlo cone |
+| [**Vehicle localisation with an ES-EKF**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/python/vehicle-localization-es-ekf) | 15-state error-state Kalman filter fusing 200 Hz IMU, GNSS and LiDAR with bias estimation: 12 cm RMSE, statistically consistent, survives a 30 s GNSS outage |
+| [**Autonomous path tracking**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/python/autonomous-path-tracking) | Pure pursuit vs Stanley on a kinematic bicycle with actuator limits and a curvature-limited speed profile: Stanley holds 2 cm RMS on a 15 m/s lane change |
+
+<img src="https://faizanssdq.github.io/assets/projects/py-bicycle.webp" alt="Path prediction with the kinematic bicycle model" width="49%"> <img src="https://faizanssdq.github.io/assets/projects/py-es-ekf.webp" alt="ES-EKF fused trajectory" width="49%">
+
+### 📡 ESP32 & MATLAB signal processing
+
+| Project | What it shows |
+|---|---|
+| [**ESP32 Wi-Fi logic analyzer**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/esp32/wifi-logic-analyzer) | 8 channels at up to 2 MS/s on a dedicated core, triggers with pre-trigger, UART and I²C decoding, browser viewer with VCD export |
+| [**ESP32 Wi-Fi waveform generator**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/esp32/wifi-waveform-generator) | DDS into both DACs through DMA, PolyBLEP anti-aliasing, sweeps and browser control with a preview of the real samples |
+| [**ESP32-CAM streaming server**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/esp32/esp32cam-streaming-server) | MJPEG video on its own server and core, login with lockout, stream token, snapshots and live camera settings |
+| [**Bluetooth LE GFSK modem**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/matlab/ble-gfsk-modem) | LE 1M PHY in MATLAB: CRC-24, whitening, GFSK, access-address sync, carrier-offset removal; 0.1 % BER at 11.6 dB |
+| [**PPG heart-rate estimator**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/matlab/ppg-heart-rate-estimator) | Wrist PPG with motion artefacts cleaned by NLMS using the accelerometer: 47.5 → 0.1 bpm error while running |
+| [**IMU orientation fusion**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/matlab/imu-orientation-fusion) | Quaternions; complementary, Mahony and Madgwick filters against ground truth (1.05° tilt RMS); fall detection |
+
+More ESP32 projects (robot car, ESP-NOW sensor network, radar) and MATLAB DSP projects (filter designer,
+Fourier analysis) are in [**Automation-and-Signal-Processing-Projects**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects).
+
 ### ⭐ Featured projects
 
 | Project | What it shows |
