@@ -47,6 +47,16 @@ Firmware designed for a health band on the **nRF52840** with **Zephyr RTOS**. Th
 
 <img src="https://faizanssdq.github.io/assets/projects/motioncore.webp" alt="MotionCore monitor: live 3D orientation" width="49%"> <img src="https://faizanssdq.github.io/assets/projects/skinsense.webp" alt="SkinSense: optical wear detection" width="49%">
 
+### 🔋 Power devices & battery management
+
+Power-device design and its firmware in [**Embedded-Power-Systems**](https://github.com/FaizanSSDQ/Embedded-Power-Systems).
+
+| Project | What it shows |
+|---|---|
+| [**FieldPower**: BLE field sensor power hub](https://github.com/FaizanSSDQ/Embedded-Power-Systems/tree/main/field-sensor-power-hub) | nRF52840 + TP4586 + INA3221 hub that powers two 5 V field sensors on their own schedules from a solar-charged Li-ion cell: rail sequencing, inrush blanking, three protection layers with exponential back-off, coulomb counting with OCV re-anchoring (0.6 % worst error over 96 h), SoC-based load shedding and BLE GATT control; 410 host checks and a field simulator |
+
+<img src="https://raw.githubusercontent.com/FaizanSSDQ/Embedded-Power-Systems/main/field-sensor-power-hub/docs/fault_handling.png" alt="FieldPower fault handling: back-off and lockout" width="100%">
+
 ### 🚗 Autonomous driving (Python)
 
 | Project | What it shows |
