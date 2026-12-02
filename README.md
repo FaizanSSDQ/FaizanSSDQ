@@ -13,6 +13,10 @@
   <a href="https://medium.com/@faizyrim.114978"><img src="https://img.shields.io/badge/Medium-articles-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
 </p>
 
+<p align="center">
+  <a href="https://faizanssdq.github.io"><img src="https://img.shields.io/badge/Visit%20My%20Website-faizanssdq.github.io-E2BD55?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=232326" alt="Visit My Website" height="56"></a>
+</p>
+
 ---
 
 ### 👋 About me
