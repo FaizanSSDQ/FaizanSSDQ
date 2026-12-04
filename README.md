@@ -1,7 +1,7 @@
 <h1 align="center">Faizan Saleem Siddiqui</h1>
 
 <p align="center">
-  <b>Embedded Firmware Engineer</b> · BLE wearables · TWS audio · Zephyr / nRF52 · STM32 · ESP32 · DSP<br>
+  <b>Embedded Firmware Engineer</b> · BLE wearables · TWS audio · Zephyr / nRF52 / nRF54 · STM32 · ESP32 · DSP<br>
   Visiting Faculty, Embedded Systems · Quaid-i-Azam University, Islamabad
 </p>
 
@@ -35,6 +35,7 @@ I completed my BS in Electronics with the **1st position** in my batch.
 ### 🔧 What I work on
 
 - **Wireless & low-power firmware:** BLE peripherals, OTA-DFU with MCUboot, power profiling (PPK2), fuel gauges
+- **Hardware security & edge AI:** nRF54 CRACEN/KMU keys, signed tamper-evident data, on-device learning models
 - **Real-time systems:** Zephyr and FreeRTOS, DMA-driven acquisition, interrupt-safe design
 - **Signal processing:** sampling, filtering, modulation and detection on microcontrollers
 - **Bring-up & production:** hardware debugging, flashing and test of embedded devices
@@ -53,13 +54,17 @@ Firmware designed for a health band on the **nRF52840** with **Zephyr RTOS**. Th
 
 ### 🔋 Power devices & battery management
 
-Power-device design and its firmware in [**Embedded-Power-Systems**](https://github.com/FaizanSSDQ/Embedded-Power-Systems).
+Power-device design and its firmware in [**Embedded-Power-Systems**](https://github.com/FaizanSSDQ/Embedded-Power-Systems), and multi-battery monitors in [**Automation-and-Signal-Processing-Projects**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects) (showcases: documentation public, source code on request).
 
 | Project | What it shows |
 |---|---|
 | [**FieldPower**: BLE field sensor power hub](https://github.com/FaizanSSDQ/Embedded-Power-Systems/tree/main/field-sensor-power-hub) | nRF52840 + TP4586 + INA3221 hub that powers two 5 V field sensors on their own schedules from a solar-charged Li-ion cell: rail sequencing, inrush blanking, three protection layers with exponential back-off, coulomb counting with OCV re-anchoring (0.6 % worst error over 96 h), SoC-based load shedding and BLE GATT control; 410 host checks and a field simulator |
+| [**CellWatch**: secure 4-battery monitor with on-device AI](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/nrf52/cellwatch-quad-battery-monitor) | nRF54LM20A + 4x MAX17262 behind a TCA9548A; BLE commands and Wi-Fi uploads to Firebase every 15 min with store-and-forward. A CRACEN/KMU hardware identity key signs a SHA-256 hash chain of all data (tamper-evident, verifiable); per-battery AI forecasts charge, estimates internal resistance and remaining life, and flags anomalies; DPPI cuts the Wi-Fi power in hardware; 383 host checks |
+| [**Multi-battery monitor on ESP32-C3**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/esp32/multi-battery-monitor-esp32c3) | The same monitor on a single ESP32-C3 with ESP-IDF: NimBLE commands, direct HTTPS to Firebase with certificate checking, LAN web dashboard and on-device AI; built for a direct comparison with the nRF54 design |
 
 <img src="https://raw.githubusercontent.com/FaizanSSDQ/Embedded-Power-Systems/main/field-sensor-power-hub/docs/fault_handling.png" alt="FieldPower fault handling: back-off and lockout" width="100%">
+
+<img src="https://faizanssdq.github.io/assets/projects/cellwatch-pcb.png" alt="CellWatch PCB: nRF54LM20A, four MAX17262 battery slots and Wi-Fi module" width="49%"> <img src="https://faizanssdq.github.io/assets/projects/esp32c3-battery.png" alt="ESP32-C3 multi-battery monitor connection diagram" width="49%">
 
 ### 🚗 Autonomous driving (Python)
 
@@ -91,7 +96,7 @@ Fourier analysis) are in [**Automation-and-Signal-Processing-Projects**](https:/
 |---|---|
 | [**FSK modem on STM32**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/stm32/fsk-modem) | 1000-baud FSK through DAC and ADC: NCO transmitter, sliding-correlator receiver, UART-style framing; bit error rate matches theory |
 | [**Dual-channel ADC sampler**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects/tree/main/stm32/dual-channel-adc-dma-sampler) | Timer-triggered ADC scan, ping-pong circular DMA, integer statistics, CRC-framed UART DMA telemetry, Python live viewer |
-| [**Automation, RTOS & signal processing**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects) | STM32, nRF52, ESP32, MATLAB and Python projects, each documented as an engineering case study with CI |
+| [**Automation, RTOS & signal processing**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects) | STM32, nRF52/nRF54, ESP32, MATLAB and Python projects, each documented as an engineering case study with CI |
 | [**Streamlit web apps**](https://github.com/FaizanSSDQ/AI-Web-Apps-Python-using-Streamlit) | Seven Python apps (audio transcription, scraping, data visualisation, image editing) with 115 automated tests |
 | [**Data engineering on AWS**](https://github.com/FaizanSSDQ/Data-Engineering-and-Visualization-Projects) | Batch and streaming pipelines, Airflow, Terraform, data quality and monitoring |
 
