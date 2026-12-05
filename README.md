@@ -19,7 +19,7 @@
 
 ---
 
-### 👋 About me
+### About me
 
 I'm an electronics engineer who builds **firmware for battery-powered wireless devices**:
 **BLE wearables** and **Bluetooth TWS audio**, with multi-channel data acquisition and real-time BLE streaming on nRF52 (Zephyr / nRF Connect SDK),
@@ -30,9 +30,9 @@ I also teach **Real-Time Systems** (STM32, FreeRTOS), **Microcontroller Interfac
 and **AI/ML on Embedded Devices** (TinyML) as Visiting Faculty at Quaid-i-Azam University, where
 I completed my BS in Electronics with the **1st position** in my batch.
 
-🌍 **Open to embedded / firmware engineering roles worldwide.**
+**Open to embedded / firmware engineering roles worldwide.**
 
-### 🔧 What I work on
+### What I work on
 
 - **Wireless & low-power firmware:** BLE peripherals, OTA-DFU with MCUboot, power profiling (PPK2), fuel gauges
 - **Hardware security & edge AI:** nRF54 CRACEN/KMU keys, signed tamper-evident data, on-device learning models
@@ -40,7 +40,7 @@ I completed my BS in Electronics with the **1st position** in my batch.
 - **Signal processing:** sampling, filtering, modulation and detection on microcontrollers
 - **Bring-up & production:** hardware debugging, flashing and test of embedded devices
 
-### 🩺 Health band & BLE wearables
+### Health band & BLE wearables
 
 Firmware designed for a health band on the **nRF52840** with **Zephyr RTOS**. The project structure is public in
 [**Health-BLE-Wearable-Devices**](https://github.com/FaizanSSDQ/Health-BLE-Wearable-Devices); the source code is available on request.
@@ -52,7 +52,7 @@ Firmware designed for a health band on the **nRF52840** with **Zephyr RTOS**. Th
 
 <img src="https://faizanssdq.github.io/assets/projects/motioncore.webp" alt="MotionCore monitor: live 3D orientation" width="49%"> <img src="https://faizanssdq.github.io/assets/projects/skinsense.webp" alt="SkinSense: optical wear detection" width="49%">
 
-### 🔋 Power devices & battery management
+### Power devices & battery management
 
 Power-device design and its firmware in [**Embedded-Power-Systems**](https://github.com/FaizanSSDQ/Embedded-Power-Systems), and multi-battery monitors in [**Automation-and-Signal-Processing-Projects**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects) (showcases: documentation public, source code on request).
 
@@ -66,7 +66,7 @@ Power-device design and its firmware in [**Embedded-Power-Systems**](https://git
 
 <img src="https://faizanssdq.github.io/assets/projects/cellwatch-pcb.png" alt="CellWatch PCB: nRF54LM20A, four MAX17262 battery slots and Wi-Fi module" width="49%"> <img src="https://faizanssdq.github.io/assets/projects/esp32c3-battery.png" alt="ESP32-C3 multi-battery monitor connection diagram" width="49%">
 
-### 🚗 Autonomous driving (Python)
+### Autonomous driving (Python)
 
 | Project | What it shows |
 |---|---|
@@ -76,7 +76,7 @@ Power-device design and its firmware in [**Embedded-Power-Systems**](https://git
 
 <img src="https://faizanssdq.github.io/assets/projects/py-bicycle.webp" alt="Path prediction with the kinematic bicycle model" width="49%"> <img src="https://faizanssdq.github.io/assets/projects/py-es-ekf.webp" alt="ES-EKF fused trajectory" width="49%">
 
-### 📡 ESP32 & MATLAB signal processing
+### ESP32 & MATLAB signal processing
 
 | Project | What it shows |
 |---|---|
@@ -90,7 +90,7 @@ Power-device design and its firmware in [**Embedded-Power-Systems**](https://git
 More ESP32 projects (robot car, ESP-NOW sensor network, radar) and MATLAB DSP projects (filter designer,
 Fourier analysis) are in [**Automation-and-Signal-Processing-Projects**](https://github.com/FaizanSSDQ/Automation-and-Signal-Processing-Projects).
 
-### ⭐ Featured projects
+### Featured projects
 
 | Project | What it shows |
 |---|---|
@@ -100,7 +100,7 @@ Fourier analysis) are in [**Automation-and-Signal-Processing-Projects**](https:/
 | [**Streamlit web apps**](https://github.com/FaizanSSDQ/AI-Web-Apps-Python-using-Streamlit) | Seven Python apps (audio transcription, scraping, data visualisation, image editing) with 115 automated tests |
 | [**Data engineering on AWS**](https://github.com/FaizanSSDQ/Data-Engineering-and-Visualization-Projects) | Batch and streaming pipelines, Airflow, Terraform, data quality and monitoring |
 
-### 🧰 Tech stack
+### Tech stack
 
 **Languages:** Embedded C, C++, Python, MATLAB
 **RTOS & SDKs:** Zephyr, nRF Connect SDK, FreeRTOS, STM32 HAL / CubeIDE, ESP-IDF, Arduino
@@ -108,14 +108,14 @@ Fourier analysis) are in [**Automation-and-Signal-Processing-Projects**](https:/
 **Protocols:** BLE, Bluetooth TWS audio, UART, SPI, QSPI, I2C, I2S, CAN, RS-485, Modbus RTU, LoRa
 **Tools:** Nordic Power Profiler Kit II, oscilloscope and logic analyser, Git, GitHub Actions
 
-### 💼 Experience
+### Experience
 
 - **Embedded Systems & Firmware Engineer**, Private Firm, Working on End to End Product Firmware Development
 - **Visiting Faculty, Embedded Systems**, Quaid-i-Azam University Islamabad,Taught the subjects of Embedded Systems, Real Time Systems, AI/ML
 - **Embedded Systems Engineer**, CNGL Engineering · Sep 2025 – Oct 2025
 - **Research Assistant, Autonomous Vehicles**, COMSIP Lab, Quaid-i-Azam University · Oct 2023 – Sep 2024
 
-### 🎓 Education & awards
+### Education & awards
 
 - **MS Electronics**, Quaid-i-Azam University Islamabad, CGPA 3.6: reinforcement learning for adaptive drone systems
 - **BS Electronics**, Quaid-i-Azam University Islamabad, CGPA 3.8: **1st position**, QAU Merit Scholarship throughout
